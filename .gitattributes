@@ -1,0 +1,4 @@
+# Как Git хранит концы строк. lf: один символ, как в Linux. crlf: два, как в Windows.
+# Звёздочка значит «все файлы», text=auto «сам отличи текст от картинок».
+* text=auto eol=lf
+*.ps1 text eol=crlf
